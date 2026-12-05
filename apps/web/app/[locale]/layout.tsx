@@ -148,7 +148,7 @@ export default async function RootLayout({ params, children }: Props) {
   }
 
   // need to call this method everywhere where static rendering is enabled
-  // https://next-intl-docs.vercel.app/docs/getting-started/app-router#add-setRequestLocale-to-all-layouts-and-pages
+  // https://next-intl.dev/docs/getting-started/app-router
   setRequestLocale(locale);
 
   const scripts = scriptsTransformer(rootData.data.site.content.scripts);
